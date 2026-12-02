@@ -4,7 +4,7 @@ const jwt     = require("jsonwebtoken");
 const pool    = require("../config/db");
 const router  = express.Router();
 
-// ✅ POST /api/auth/register
+// POST /api/auth/register
 router.post("/register", async (req, res) => {
   try {
     const { username, email, password, secretKey } = req.body;
@@ -56,7 +56,7 @@ router.post("/register", async (req, res) => {
   }
 });
 
-// ✅ POST /api/auth/login
+//  POST /api/auth/login
 router.post("/login", async (req, res) => {
   try {
     const { username, password } = req.body;
@@ -113,7 +113,7 @@ router.post("/login", async (req, res) => {
   }
 });
 
-// ✅ POST /api/auth/change-password
+//  POST /api/auth/change-password
 router.post("/change-password", async (req, res) => {
   try {
     const { currentPassword, newPassword } = req.body;
